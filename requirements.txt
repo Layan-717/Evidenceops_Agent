@@ -1,0 +1,8 @@
+llama-index-core
+llama-index-llms-openai
+llama-index-embeddings-openai
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pytest
